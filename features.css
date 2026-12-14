@@ -35,3 +35,24 @@ body.dark-mode :where(.cart-open,.cycle,.cycle.active,.billing-switch){backgroun
 .theme-toggle:hover{transform:translateY(-1px);box-shadow:0 5px 16px #24495c20}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 
+/* High-contrast, live theme colors for every site and auth header */
+body.dark-mode .site-header{background:linear-gradient(110deg,#172a36,#1b303d);border-bottom-color:#3d5663;color:#edf5f8}
+body.dark-mode .site-header .brand,body.dark-mode .site-header .brand strong{color:#f0f6f9}
+body.dark-mode .site-header .brand strong span{color:#9ed8f4}
+body.dark-mode .site-header .brand-mark{color:#a8ddf5}
+body.dark-mode .site-header .brand small{color:#c6d6de}
+body.dark-mode .site-header .nav a,body.dark-mode .site-header .nav button{color:#d7e8ef}
+body.dark-mode .site-header .nav a:hover,body.dark-mode .site-header .nav a.active{color:#83c9eb}
+body.dark-mode .site-header .nav .nav-login{background:#2b4555;color:#eff8fb;border:1px solid #476574}
+body.dark-mode .site-header .nav-icon{color:#bfe7fa}
+body.dark-mode .site-header .menu-toggle,body.dark-mode .site-header .mobile-account{color:#c8eafa}
+body.dark-mode .site-header .avatar{background:#31556a;color:#f2f8fb}
+body.dark-mode .site-header .theme-toggle,body.dark-mode .auth-header .theme-toggle{background:#263e4b;color:#eff8fb;border-color:#6a8b9d}
+body.dark-mode .auth-header{background:#152631;color:#edf5f8;border-bottom:1px solid #354d59}
+body.dark-mode .auth-header>a{color:#c9e7f4}
+body.dark-mode .auth-header .brand,body.dark-mode .auth-header .brand strong{color:#f0f6f9}
+body.dark-mode .auth-header .brand strong span{color:#9ed8f4}
+body.dark-mode .auth-header .brand-mark{color:#a8ddf5}
+body.dark-mode .auth-header .brand small{color:#c6d6de}
+@media(max-width:700px){body.dark-mode .site-header .nav{background:#152631;border-top:1px solid #354d59;box-shadow:0 12px 24px #06101888}body.dark-mode .site-header .nav a,body.dark-mode .site-header .nav button{color:#d7e8ef}body.dark-mode .site-header .nav a.active{color:#83c9eb}}
+

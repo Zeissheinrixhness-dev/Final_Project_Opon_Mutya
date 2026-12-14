@@ -2,7 +2,7 @@
 (() => {
   const $ = (s, root = document) => root.querySelector(s);
   const $$ = (s, root = document) => [...root.querySelectorAll(s)];
-  const featureStyles=document.createElement('link');featureStyles.rel='stylesheet';featureStyles.href='features.css?v=brand-dark-20261214b';document.head.append(featureStyles);
+  const featureStyles=document.createElement('link');featureStyles.rel='stylesheet';featureStyles.href='features.css?v=brand-dark-20261214c';document.head.append(featureStyles);
   const pwaStyles=document.createElement('link');pwaStyles.rel='stylesheet';pwaStyles.href='pwa.css?v=brand-dark-20261214b';document.head.append(pwaStyles);
   const manifest=document.createElement('link');manifest.rel='manifest';manifest.href='manifest.webmanifest?v=brand-dark-20261214b';document.head.append(manifest);
   if('serviceWorker'in navigator&&location.protocol==='https:')navigator.serviceWorker.register('/sw.js').catch(()=>{});
