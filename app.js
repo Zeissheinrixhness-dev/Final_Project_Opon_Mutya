@@ -13,8 +13,9 @@
   const toast = (message) => { const node = $('.toast'); if (!node) return; node.textContent = message; node.classList.add('show'); clearTimeout(window.toastTimer); window.toastTimer = setTimeout(() => node.classList.remove('show'), 2800); };
   let account = read('dw-account', null);
   let settings=read('dw-settings',[true,true,true,false]);
-  const applyTheme=(dark,persist=true)=>{document.body.classList.toggle('dark-mode',dark);document.documentElement.style.colorScheme=dark?'dark':'light';if(persist)write('dw-theme',dark?'dark':'light');$$('[data-theme-toggle]').forEach(toggle=>{if(toggle instanceof HTMLInputElement)toggle.checked=dark;toggle.setAttribute('aria-pressed',String(dark));if(toggle instanceof HTMLButtonElement)toggle.textContent=dark?'☀ Light':'☾ Dark';});};
-  applyTheme(read('dw-theme','light')==='dark');
+  settings[3]=read('dw-theme','light')==='dark';
+  const applyTheme=(dark,persist=true)=>{document.body.classList.toggle('dark-mode',dark);document.documentElement.style.colorScheme=dark?'dark':'light';settings[3]=dark;if(persist){write('dw-theme',dark?'dark':'light');write('dw-settings',settings);}$$('[data-theme-toggle]').forEach(toggle=>{if(toggle instanceof HTMLInputElement)toggle.checked=dark;toggle.setAttribute('aria-pressed',String(dark));if(toggle instanceof HTMLButtonElement)toggle.textContent=dark?'☀ Light':'☾ Dark';});const settingToggle=$$('.setting-row input')[3];if(settingToggle)settingToggle.checked=dark;};
+  applyTheme(settings[3],false);
   let themeButton=$('[data-theme-toggle]');if(!themeButton){themeButton=document.createElement('button');themeButton.type='button';themeButton.className='theme-toggle';themeButton.dataset.themeToggle='';themeButton.setAttribute('aria-label','Toggle dark theme');$('.site-header,.auth-header')?.append(themeButton);}themeButton.textContent=read('dw-theme','light')==='dark'?'☀ Light':'☾ Dark';themeButton.setAttribute('aria-pressed',String(read('dw-theme','light')==='dark'));
   themeButton.addEventListener('click',()=>{const dark=document.body.classList.contains('dark-mode');applyTheme(!dark);themeButton.textContent=dark?'☾ Dark':'☀ Light';});
   window.addEventListener('storage',event=>{if(event.key==='dw-theme')applyTheme(event.newValue==='dark',false);if(event.key==='dw-settings'){settings=read('dw-settings',[true,true,true,false]);}});
@@ -127,7 +128,7 @@
   if(document.body.dataset.page==='files'){
     const totalBytes=files.filter(file=>!file.trashed).reduce((sum,file)=>sum+Number(file.bytes||0),0);$('.files-wrap .dashboard-welcome')?.prepend(localNotice(`${files.filter(file=>!file.trashed).length} files · ${totalBytes<1048576?`${Math.round(totalBytes/1024)} KB`:`${(totalBytes/1048576).toFixed(1)} MB`} stored in this browser. Uploads are not synced to a shared cloud.`));
   }
-  $$('.setting-row input').forEach((input,index)=>{input.checked=settings[index]??input.checked;input.addEventListener('change',()=>{settings=$$('.setting-row input').map(x=>x.checked);write('dw-settings',settings);if(index===3)applyTheme(input.checked);toast('Preference saved on this browser.');});});
+  $$('.setting-row input').forEach((input,index)=>{input.checked=index===3?read('dw-theme','light')==='dark':settings[index]??input.checked;input.addEventListener('change',()=>{settings=$$('.setting-row input').map(x=>x.checked);if(index===3)applyTheme(input.checked);else write('dw-settings',settings);toast('Preference saved on this browser.');});});
   if(document.body.dataset.page==='admin'&&settings[2])setInterval(saveStock,60000);
   if(document.body.dataset.page==='dashboard'){
     $$('[data-file-count]').forEach(node=>node.textContent=`${files.filter(f=>!f.trashed).length} files`);
