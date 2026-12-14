@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5f0">
+  <meta name="description" content="Mutya Opon — thoughtful finds, made to be kept.">
+  <title>Mutya Opon — Objects with a story</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">A little something for you — free local delivery on orders over ₱2,500 <span>✦</span></div>
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="Mutya Opon home">mutya<span>.</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#shop">Shop</a><a href="#story">Our story</a><a href="#journal">Journal</a><a href="media.html">The maker's table</a><a href="#contact">Find us</a>
+    </nav>
+    <div class="header-actions">
+      <button class="text-button" data-action="signin">Sign in</button>
+      <button class="icon-button" data-action="cart" aria-label="Open shopping bag">Bag <span class="bag-count">0</span></button>
+    </div>
+  </header>
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy"><p class="eyebrow">A little piece of home</p><h1>Objects with<br>a <em>story.</em></h1><p>Thoughtful finds, made to be kept. Discover the beauty of local craft and everyday rituals.</p><a class="button button-dark" href="#shop">Explore the collection <span>↗</span></a><div class="hero-note"><span>✳</span> Carefully chosen, close to home</div></div>
+      <div class="hero-art"><img src="https://images.unsplash.com/photo-1614179689702-355944cd0918?auto=format&fit=crop&w=1400&q=85" alt="Handwoven natural fiber bag on a warm studio backdrop"><div class="image-caption">The everyday edit · 01/04</div><div class="round-stamp">LOCAL<br>BY NATURE</div></div>
+    </section>
+    <section class="trust-row"><span>✳ Made with intention</span><span>✳ Rooted in Iloilo</span><span>✳ Packed with care</span><span>✳ Small-batch always</span></section>
+    <section class="shop-section section-wrap" id="shop"><div class="section-heading"><div><p class="eyebrow">Find your favorite</p><h2>The good things</h2></div><a class="underlink" href="#all-products">Shop everything <span>↗</span></a></div><div class="filter-row"><button class="filter active" data-filter="All">All the good things</button><button class="filter" data-filter="Bags">Bags</button><button class="filter" data-filter="Home">For the home</button><button class="filter" data-filter="Wear">Wear & carry</button><button class="filter" data-filter="Gifts">Little gifts</button><span class="results-count"></span></div><div class="product-grid" id="all-products"></div></section>
+    <section class="story-section" id="story"><div class="story-photo"><img src="https://images.unsplash.com/photo-1590736969955-71cc94901144?auto=format&fit=crop&w=1200&q=85" alt="A artisan weaving a natural fiber basket"></div><div class="story-copy"><p class="eyebrow">Made here, with heart</p><h2>Good things grow<br>close to <em>home.</em></h2><p>Mutya Opon is a love letter to the makers and materials of our islands. We bring together useful, beautiful pieces with a little bit of Iloilo in every detail.</p><a class="underlink" href="#about">Get to know us <span>↗</span></a></div></section>
+    <section class="journal-section section-wrap" id="journal"><div class="section-heading"><div><p class="eyebrow">A slower kind of living</p><h2>Notes from home</h2></div><a class="underlink" href="#journal">Read our journal <span>↗</span></a></div><div class="journal-grid"><article><div class="journal-image"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80" alt="Soft light on a carefully considered home"></div><p class="eyebrow">At home · 5 min read</p><h3>Making a little room for the everyday</h3><a class="underlink" href="#journal">Read story ↗</a></article><article><div class="journal-image"><img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=800&q=80" alt="Hands carefully making something by hand"></div><p class="eyebrow">Our makers · 4 min read</p><h3>The hands behind the beautiful things</h3><a class="underlink" href="#journal">Read story ↗</a></article></div></section>
+    <section class="newsletter"><p class="eyebrow">Letters from the islands</p><h2>A little good in your inbox.</h2><p>New finds, maker stories and the occasional treat. Only when we have something lovely to say.</p><form id="newsletter-form"><label class="sr-only" for="newsletter-email">Email address</label><input id="newsletter-email" type="email" placeholder="Your email address" required><button type="submit">Count me in ↗</button></form><small>By subscribing, you agree to receive our occasional notes.</small></section>
+  </main>
+  <footer id="contact"><div class="footer-top"><a class="wordmark" href="#home">mutya<span>.</span></a><p>Thoughtful finds, made to be kept.<br>Rooted in Iloilo, shared with love.</p><div class="footer-links"><a href="#about">About us</a><a href="mailto:hello@mutyaopon.com">Contact us</a><a href="#shipping">Shipping & returns</a><a href="#privacy">Privacy policy</a></div><div class="social-links"><a href="#instagram">Instagram ↗</a><a href="#facebook">Facebook ↗</a></div></div><div class="footer-bottom"><span>© 2026 Mutya Opon. Made with care in Iloilo.</span><span>Pay securely · Visa · Mastercard · GCash</span></div></footer>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <dialog id="app-dialog" class="app-dialog"><button class="dialog-close" aria-label="Close">×</button><div class="dialog-content"></div></dialog>
+  <script src="app.js"></script>
+</body>
+</html>
+
