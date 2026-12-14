@@ -8,7 +8,7 @@
   const account = read('dw-account', null);
   $$('[data-user-name]').forEach(node => node.textContent = account?.name?.split(' ')[0] || 'Derrick');
   const menu = $('.menu-toggle');
-  menu?.addEventListener('click', () => { const open = menu.getAttribute('aria-expanded') !== 'true'; menu.setAttribute('aria-expanded', String(open)); $('.nav')?.classList.toggle('nav-open', open); });
+  menu?.addEventListener('click', () => { const open = menu.getAttribute('aria-expanded') !== 'true'; menu.setAttribute('aria-expanded', String(open)); $('.nav')?.classList.toggle('open', open); });
   $$('[data-signout]').forEach(button => button.addEventListener('click', () => { localStorage.removeItem('dw-account'); toast('You have signed out.'); setTimeout(() => location.href = 'index.html', 700); }));
   $$('[data-social]').forEach(button => button.addEventListener('click', () => toast(`${button.dataset.social} sign in is a demo preview.`)));
   $$('[data-show-password], .show-password').forEach(button => button.addEventListener('click', () => { const input = button.parentElement.querySelector('input'); if (input) { input.type = input.type === 'password' ? 'text' : 'password'; button.setAttribute('aria-label', input.type === 'password' ? 'Show password' : 'Hide password'); } }));
