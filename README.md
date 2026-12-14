@@ -1,29 +1,32 @@
 # DodzWORKZ Cloud Storage Solutions
 
-A responsive website inspired by the supplied Figma project for DodzWORKZ Cloud Storage Solutions LLC. It follows the blue glass-inspired visual direction and carries the project’s landing, plans, sign-up and login, cloud dashboard, file library with table and media player, billing preview, about/contact, and admin stock/settings screens into a cohesive multi-page website.
-
-## Run locally
-
-Open `index.html` in a browser or serve this directory with any static web server. The site uses semantic HTML, custom CSS, and vanilla JavaScript with no build step.
+A responsive, multi-page website based on the supplied Figma project. It brings the DodzWORKZ cloud storage landing page, pricing, account forms, user dashboard, file library and media player, billing preview, support, and admin workspace into one cohesive site.
 
 ## Pages
 
-- `index.html` — home, services, plan overview, updates
-- `about.html` — company information and contact form
-- `signup.html`, `login.html` — account form previews
-- `dashboard.html` — storage usage, drive health, recent files
-- `media.html` — searchable/sortable file table, local upload preview, audio player
-- `billing.html` — plan selection and non-processing checkout preview
-- `admin.html` — client list, settings, and storage plan stock management
+- `index.html` — homepage, services, pricing, updates
+- `about.html` — company information, services, contact form
+- `signup.html`, `login.html` — local demo account flows
+- `dashboard.html` — storage dashboard, smart tips, order history
+- `media.html` — uploads, previews, search, sort, favorites, Trash, media player
+- `billing.html` — plans, cart, order and invoice preview
+- `admin.html` — demo clients, stock, orders, support inbox, preferences, CSV exports
 
-## Demo behavior and limits
+## Demo access
 
-Vanilla JavaScript handles responsive navigation, form validation, file filtering/search/sorting, a browser-local upload list, account preview, and admin controls. Demo data is stored in `localStorage` on the current browser. Authentication, cloud file persistence, account security, actual payments, and staff authorization require a secure backend and are not represented as live services here. The sample media player loads a remote audio preview.
+Select **Continue as demo admin** from the login page. The public demo account is `admin@dodzworx.demo` / `CloudDemo!2026`.
 
-## Deployment
+## Browser-only storage
 
-The project is a static site and can be deployed to Vercel with the **Other** framework preset and repository root as the output. `vercel.json` enables clean URLs.
+This is a free static-site prototype. Accounts (passwords are locally hashed), uploaded file contents (IndexedDB), orders, contact messages, inventory, and preferences are saved in the current browser. It includes an installable offline app shell, file preview/download and soft-delete/restore, local media playback, CSV reports, and invoice downloads. The public demo administrator credentials are visible by design.
 
-## Git branches and contributions
+This build has no shared database or server-side authentication, email verification, cloud file sync, or payment processing. Do not enter real customer, password, or payment information. Data does not follow you to another device or browser. Real multi-user administration, storage, and payments need connected backend and provider credentials.
 
-`main` is the production branch; `branch1` is available for member contributions. Merge reviewed member changes into `main`. Each contributor must commit using their own GitHub identity so the contribution record is accurate.
+## Run and deploy
+
+Open `index.html` directly or serve the repository root with any static server. The project uses semantic HTML, custom CSS and vanilla JavaScript and has no build step. It can be deployed to Vercel with the **Other** framework preset and repository root as the output. `vercel.json` configures clean URLs.
+
+## Git branches
+
+`main` is the production branch and `branch1` is the member contribution branch. Contributors should commit with their own GitHub identities.
+

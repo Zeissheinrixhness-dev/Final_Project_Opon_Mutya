@@ -1,0 +1,12 @@
+{
+  "name": "DodzWORKZ Cloud Storage",
+  "short_name": "DodzWORKZ",
+  "description": "Your files, always within reach.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f7fafc",
+  "theme_color": "#517c96",
+  "icons": [{"src":"/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
+
