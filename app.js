@@ -2,9 +2,9 @@
 (() => {
   const $ = (s, root = document) => root.querySelector(s);
   const $$ = (s, root = document) => [...root.querySelectorAll(s)];
-  const featureStyles=document.createElement('link');featureStyles.rel='stylesheet';featureStyles.href='features.css?v=brand-dark-20261214';document.head.append(featureStyles);
-  const pwaStyles=document.createElement('link');pwaStyles.rel='stylesheet';pwaStyles.href='pwa.css?v=brand-dark-20261214';document.head.append(pwaStyles);
-  const manifest=document.createElement('link');manifest.rel='manifest';manifest.href='manifest.webmanifest?v=brand-dark-20261214';document.head.append(manifest);
+  const featureStyles=document.createElement('link');featureStyles.rel='stylesheet';featureStyles.href='features.css?v=brand-dark-20261214b';document.head.append(featureStyles);
+  const pwaStyles=document.createElement('link');pwaStyles.rel='stylesheet';pwaStyles.href='pwa.css?v=brand-dark-20261214b';document.head.append(pwaStyles);
+  const manifest=document.createElement('link');manifest.rel='manifest';manifest.href='manifest.webmanifest?v=brand-dark-20261214b';document.head.append(manifest);
   if('serviceWorker'in navigator&&location.protocol==='https:')navigator.serviceWorker.register('/sw.js').catch(()=>{});
   const connectionPill=document.createElement('span');connectionPill.className='connection-pill';connectionPill.setAttribute('role','status');document.body.append(connectionPill);const updateConnection=()=>{connectionPill.textContent=navigator.onLine?'● ONLINE':'◌ OFFLINE · LOCAL MODE';connectionPill.classList.toggle('offline',!navigator.onLine);};window.addEventListener('online',updateConnection);window.addEventListener('offline',updateConnection);updateConnection();
   let installPrompt=null;window.addEventListener('beforeinstallprompt',event=>{event.preventDefault();installPrompt=event;const button=document.createElement('button');button.type='button';button.className='button button-outline-blue install-app-button';button.textContent='Install app ⤓';button.addEventListener('click',async()=>{if(!installPrompt)return;installPrompt.prompt();await installPrompt.userChoice;installPrompt=null;button.remove();});$('.site-header')?.append(button);});
