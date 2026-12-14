@@ -1,28 +1,29 @@
-# Mutya Opon
+# DodzWORKZ Cloud Storage Solutions
 
-A responsive storefront for local, small-batch finds. Built with semantic HTML, custom CSS and vanilla JavaScript.
+A responsive website inspired by the supplied Figma project for DodzWORKZ Cloud Storage Solutions LLC. It follows the blue glass-inspired visual direction and carries the project’s landing, plans, sign-up and login, cloud dashboard, file library with table and media player, billing preview, about/contact, and admin stock/settings screens into a cohesive multi-page website.
 
 ## Run locally
 
-Open `index.html` in a browser or serve this folder with any static web server. No build step or dependencies are required.
+Open `index.html` in a browser or serve this directory with any static web server. The site uses semantic HTML, custom CSS, and vanilla JavaScript with no build step.
 
-## Included interactions
+## Pages
 
-- Product collection filters and quick add-to-bag
-- Cart quantity controls and subtotal
-- Local browser sign-in profile
-- Delivery and billing checkout preview (no real payments)
-- Stockroom management: press **Alt + Shift + M** to open the demo staff panel; add products or adjust stock
-- Newsletter form and responsive mobile navigation
-- Separate maker's table and media page with sortable collection table and audio player
+- `index.html` — home, services, plan overview, updates
+- `about.html` — company information and contact form
+- `signup.html`, `login.html` — account form previews
+- `dashboard.html` — storage usage, drive health, recent files
+- `media.html` — searchable/sortable file table, local upload preview, audio player
+- `billing.html` — plan selection and non-processing checkout preview
+- `admin.html` — client list, settings, and storage plan stock management
 
-The demo saves cart, product and profile data in `localStorage` on the current device. A production store needs a secure backend, real authentication, payment provider, order persistence and staff access controls.
+## Demo behavior and limits
 
-## Deploy to Vercel
+Vanilla JavaScript handles responsive navigation, form validation, file filtering/search/sorting, a browser-local upload list, account preview, and admin controls. Demo data is stored in `localStorage` on the current browser. Authentication, cloud file persistence, account security, actual payments, and staff authorization require a secure backend and are not represented as live services here. The sample media player loads a remote audio preview.
 
-Import the repository in Vercel and select the **Other** framework preset. There is no build command; serve the repository root. `vercel.json` configures static clean URLs.
+## Deployment
 
-## Git branches
+The project is a static site and can be deployed to Vercel with the **Other** framework preset and repository root as the output. `vercel.json` enables clean URLs.
 
-Create `main` as the production branch and `branch1` for member contributions. Merge reviewed feature commits from `branch1` into `main` when ready.
+## Git branches and contributions
 
+`main` is the production branch; `branch1` is available for member contributions. Merge reviewed member changes into `main`. Each contributor must commit using their own GitHub identity so the contribution record is accurate.

@@ -1,44 +1,43 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f5f0">
-  <meta name="description" content="Mutya Opon — thoughtful finds, made to be kept.">
-  <title>Mutya Opon — Objects with a story</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#517c96">
+  <meta name="description" content="DodzWORKZ Cloud Storage Solutions — your data, protected, accessible, trusted.">
+  <title>DodzWORKZ Cloud Storage Solutions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&family=Afacad:wght@400;500;600;700&family=Dela+Gothic+One&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-  <div class="announcement">A little something for you — free local delivery on orders over ₱2,500 <span>✦</span></div>
-  <header class="site-header">
-    <a class="wordmark" href="#home" aria-label="Mutya Opon home">mutya<span>.</span></a>
-    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-    <nav class="main-nav" aria-label="Main navigation">
-      <a href="#shop">Shop</a><a href="#story">Our story</a><a href="#journal">Journal</a><a href="media.html">The maker's table</a><a href="#contact">Find us</a>
-    </nav>
-    <div class="header-actions">
-      <button class="text-button" data-action="signin">Sign in</button>
-      <button class="icon-button" data-action="cart" aria-label="Open shopping bag">Bag <span class="bag-count">0</span></button>
-    </div>
-  </header>
-  <main id="home">
-    <section class="hero">
-      <div class="hero-copy"><p class="eyebrow">A little piece of home</p><h1>Objects with<br>a <em>story.</em></h1><p>Thoughtful finds, made to be kept. Discover the beauty of local craft and everyday rituals.</p><a class="button button-dark" href="#shop">Explore the collection <span>↗</span></a><div class="hero-note"><span>✳</span> Carefully chosen, close to home</div></div>
-      <div class="hero-art"><img src="https://images.unsplash.com/photo-1614179689702-355944cd0918?auto=format&fit=crop&w=1400&q=85" alt="Handwoven natural fiber bag on a warm studio backdrop"><div class="image-caption">The everyday edit · 01/04</div><div class="round-stamp">LOCAL<br>BY NATURE</div></div>
+<body data-page="home">
+  <div class="topline">CLOUD STORAGE, MADE SIMPLE <span>·</span> Your data. Protected. Accessible. Trusted.</div>
+  <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">☁</span><span><strong>Dodz<span>WORKZ</span></strong><small>Cloud Storage Solutions LLC</small></span></a>
+    <button class="menu-toggle" aria-expanded="false" aria-label="Open navigation">☰</button><nav class="nav"><a class="active" href="index.html">Home</a><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#updates">Updates</a><a href="about.html">About</a><a class="nav-login" href="login.html">Log in</a><a class="nav-icon" href="dashboard.html" aria-label="Open settings">⚙</a></nav>
+    <a class="mobile-account" href="dashboard.html">My Cloud ↗</a></header>
+  <main>
+    <section class="hero-blue">
+      <div class="hero-main"><p class="eyebrow light">DODZWORKZ CLOUD STORAGE SOLUTIONS</p><h1>More peace of mind,<br>less <em>errors.</em></h1><p>Turn cloud capabilities into your competitive edge. Together, we’ll craft a tailored strategy that makes migration seamless, modernization exciting and multi-cloud management intuitive. Ready to unlock new possibilities?</p><div class="hero-buttons"><a class="button button-glass" href="signup.html">Join now <span>↗</span></a><a class="button button-outline" href="#pricing">Pricing</a></div></div>
+      <aside class="hero-status"><div class="status-face">:)</div><p>Everything is gonna be alright.<br>I promise.</p><div class="progress-caption"><span>Storage systems online</span><strong>96%</strong></div><div class="progress-track"><span style="width:96%"></span></div><div class="qr-placeholder" aria-hidden="true"><span>▦</span><small>SCAN FOR<br>SUPPORT</small></div><small class="hero-status-note">Your files are protected and available whenever you need them.</small></aside>
     </section>
-    <section class="trust-row"><span>✳ Made with intention</span><span>✳ Rooted in Iloilo</span><span>✳ Packed with care</span><span>✳ Small-batch always</span></section>
-    <section class="shop-section section-wrap" id="shop"><div class="section-heading"><div><p class="eyebrow">Find your favorite</p><h2>The good things</h2></div><a class="underlink" href="#all-products">Shop everything <span>↗</span></a></div><div class="filter-row"><button class="filter active" data-filter="All">All the good things</button><button class="filter" data-filter="Bags">Bags</button><button class="filter" data-filter="Home">For the home</button><button class="filter" data-filter="Wear">Wear & carry</button><button class="filter" data-filter="Gifts">Little gifts</button><span class="results-count"></span></div><div class="product-grid" id="all-products"></div></section>
-    <section class="story-section" id="story"><div class="story-photo"><img src="https://images.unsplash.com/photo-1590736969955-71cc94901144?auto=format&fit=crop&w=1200&q=85" alt="A artisan weaving a natural fiber basket"></div><div class="story-copy"><p class="eyebrow">Made here, with heart</p><h2>Good things grow<br>close to <em>home.</em></h2><p>Mutya Opon is a love letter to the makers and materials of our islands. We bring together useful, beautiful pieces with a little bit of Iloilo in every detail.</p><a class="underlink" href="#about">Get to know us <span>↗</span></a></div></section>
-    <section class="journal-section section-wrap" id="journal"><div class="section-heading"><div><p class="eyebrow">A slower kind of living</p><h2>Notes from home</h2></div><a class="underlink" href="#journal">Read our journal <span>↗</span></a></div><div class="journal-grid"><article><div class="journal-image"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80" alt="Soft light on a carefully considered home"></div><p class="eyebrow">At home · 5 min read</p><h3>Making a little room for the everyday</h3><a class="underlink" href="#journal">Read story ↗</a></article><article><div class="journal-image"><img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=800&q=80" alt="Hands carefully making something by hand"></div><p class="eyebrow">Our makers · 4 min read</p><h3>The hands behind the beautiful things</h3><a class="underlink" href="#journal">Read story ↗</a></article></div></section>
-    <section class="newsletter"><p class="eyebrow">Letters from the islands</p><h2>A little good in your inbox.</h2><p>New finds, maker stories and the occasional treat. Only when we have something lovely to say.</p><form id="newsletter-form"><label class="sr-only" for="newsletter-email">Email address</label><input id="newsletter-email" type="email" placeholder="Your email address" required><button type="submit">Count me in ↗</button></form><small>By subscribing, you agree to receive our occasional notes.</small></section>
+    <section class="benefits-strip"><span>◈ Secure storage</span><span>◈ Easy file access</span><span>◈ Automatic backups</span><span>◈ Built for every device</span></section>
+    <section class="section services-section" id="services"><div class="section-kicker">What we do</div><div class="section-title-row"><h2>Storage that keeps<br>up with <em>you.</em></h2><p>From your first backup to a growing team archive, the essentials stay simple: safe files, easy access, and a little more room when you need it.</p></div><div class="service-grid">
+      <article class="service-card"><span class="service-icon">▤</span><h3>Cloud file storage</h3><p>Securely store files in the cloud and get to them anytime, anywhere.</p><a href="dashboard.html">Explore your drive ↗</a></article>
+      <article class="service-card"><span class="service-icon">⟲</span><h3>Backup & recovery</h3><p>Protect important work with dependable backups and simple recovery.</p><a href="about.html#services">How it works ↗</a></article>
+      <article class="service-card"><span class="service-icon">↗</span><h3>File sharing</h3><p>Share with a link and make collaboration feel effortless.</p><a href="media.html">See your files ↗</a></article>
+      <article class="service-card"><span class="service-icon">◇</span><h3>Storage protection</h3><p>Thoughtful security helps keep your files private and protected.</p><a href="about.html#security">Our approach ↗</a></article>
+    </div></section>
+    <section class="plans-section" id="pricing"><div class="section"><div class="section-kicker">Plans and pricing</div><div class="section-title-row"><h2>Room for all<br>the <em>important things.</em></h2><p>Choose a plan that fits your everyday. Monthly and yearly options keep it flexible, with a little welcome discount on your first subscription.</p></div><div class="billing-switch" role="group" aria-label="Billing cycle"><button class="cycle active" data-cycle="monthly">Monthly</button><button class="cycle" data-cycle="yearly">Yearly <span>Save 5%</span></button></div>
+      <div class="plan-grid">
+        <article class="plan-card"><div class="plan-name">NORMAL <span>01</span></div><p class="plan-capacity">128<span>GB</span></p><p class="plan-desc">Great for casual users</p><ul><li>Cloud storage</li><li>Monthly renewal</li><li>Storage protection</li></ul><div class="plan-price"><strong data-price="normal">₱50</strong><span>/ month</span></div><button class="button button-blue" data-add-plan="normal">Add to cart <span>+</span></button></article>
+        <article class="plan-card featured"><div class="plan-badge">MOST POPULAR</div><div class="plan-name">PRO <span>02</span></div><p class="plan-capacity">256<span>GB</span></p><p class="plan-desc">More space for your projects</p><ul><li>Cloud storage</li><li>Monthly renewal</li><li>Storage protection</li></ul><div class="plan-price"><strong data-price="pro">₱150</strong><span>/ month</span></div><button class="button button-blue" data-add-plan="pro">Add to cart <span>+</span></button></article>
+        <article class="plan-card"><div class="plan-name">PREMIUM <span>03</span></div><p class="plan-capacity">512<span>GB</span></p><p class="plan-desc">For creative work that grows</p><ul><li>Cloud storage</li><li>Monthly renewal</li><li>Storage protection</li></ul><div class="plan-price"><strong data-price="premium">₱300</strong><span>/ month</span></div><button class="button button-blue" data-add-plan="premium">Add to cart <span>+</span></button></article>
+        <article class="plan-card gold"><div class="plan-name">GOLD <span>04</span></div><p class="plan-capacity">1<span>TB</span></p><p class="plan-desc">Extra room for bigger libraries</p><ul><li>Cloud storage</li><li>Monthly renewal</li><li>Storage protection</li></ul><div class="plan-price"><strong data-price="gold">₱600</strong><span>/ month</span></div><button class="button button-blue" data-add-plan="gold">Add to cart <span>+</span></button></article>
+      </div><div class="plan-foot"><span>Need a custom fit?</span><a href="billing.html#upgrade">Explore mix-and-match and upgrades ↗</a><button class="cart-open" data-action="cart">Cart <span class="cart-count">0</span></button></div>
+    </div></section>
+    <section class="updates-section section" id="updates"><div class="updates-copy"><div class="section-kicker">Updates from the cloud</div><h2>More peace of mind,<br>less <em>hassle.</em></h2><p>We keep improving the tools that make your storage feel dependable. Follow the latest service notes, tips and feature announcements.</p><a class="button button-dark" href="about.html#contact">Get in touch ↗</a></div><div class="update-card"><div class="update-card-top"><span>STATUS NOTE · 001</span><span class="live-dot">● ALL SYSTEMS GO</span></div><div class="update-emoji">:) </div><h3>Everything is gonna be alright.<br>I promise.</h3><p>Files stay within reach, wherever your day takes you.</p><div class="update-progress"><span></span></div><small>Service status <strong>96% complete</strong></small></div></section>
+    <section class="cta-band"><div><div class="section-kicker light">Start with a little room</div><h2>Your files deserve<br>a safer <em>home.</em></h2></div><a class="button button-white" href="signup.html">Start your free trial ↗</a></section>
   </main>
-  <footer id="contact"><div class="footer-top"><a class="wordmark" href="#home">mutya<span>.</span></a><p>Thoughtful finds, made to be kept.<br>Rooted in Iloilo, shared with love.</p><div class="footer-links"><a href="#about">About us</a><a href="mailto:hello@mutyaopon.com">Contact us</a><a href="#shipping">Shipping & returns</a><a href="#privacy">Privacy policy</a></div><div class="social-links"><a href="#instagram">Instagram ↗</a><a href="#facebook">Facebook ↗</a></div></div><div class="footer-bottom"><span>© 2026 Mutya Opon. Made with care in Iloilo.</span><span>Pay securely · Visa · Mastercard · GCash</span></div></footer>
-  <div class="toast" role="status" aria-live="polite"></div>
-  <dialog id="app-dialog" class="app-dialog"><button class="dialog-close" aria-label="Close">×</button><div class="dialog-content"></div></dialog>
+  <footer class="site-footer"><div class="footer-main"><a class="brand" href="index.html"><span class="brand-mark">☁</span><span><strong>Dodz<span>WORKZ</span></strong><small>Cloud Storage Solutions LLC</small></span></a><p>Your data.<br>Protected. Accessible. Trusted.</p><div class="footer-links"><a href="about.html">About us</a><a href="about.html#services">Services</a><a href="billing.html">Plans and pricing</a><a href="media.html">Files & media</a><a href="admin.html">Admin</a></div><div class="footer-social"><span>Find us on</span><a href="#facebook">Facebook ↗</a><a href="#github">Github ↗</a></div></div><div class="footer-bottom"><span>© 2006–2026 DodzWORKZ, LLC. All rights reserved.</span><span>DodzWORKZ® is a registered trademark.</span></div></footer>
+  <div class="toast" role="status" aria-live="polite"></div><dialog class="app-dialog" id="cart-dialog"><button class="dialog-close" data-action="close-dialog" aria-label="Close">×</button><div class="dialog-body"></div></dialog>
   <script src="app.js"></script>
 </body>
 </html>
-
