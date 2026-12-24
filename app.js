@@ -2,7 +2,7 @@
 (() => {
   const $ = (s, root = document) => root.querySelector(s);
   const $$ = (s, root = document) => [...root.querySelectorAll(s)];
-  const featureStyles=document.createElement('link');featureStyles.rel='stylesheet';featureStyles.href='features.css?v=brand-dark-20261214c';document.head.append(featureStyles);
+  const featureStyles=document.createElement('link');featureStyles.rel='stylesheet';featureStyles.href='features.css?v=visual-polish-20261218a';document.head.append(featureStyles);
   const pwaStyles=document.createElement('link');pwaStyles.rel='stylesheet';pwaStyles.href='pwa.css?v=brand-dark-20261214b';document.head.append(pwaStyles);
   const manifest=document.createElement('link');manifest.rel='manifest';manifest.href='manifest.webmanifest?v=brand-dark-20261214b';document.head.append(manifest);
   if('serviceWorker'in navigator&&location.protocol==='https:')navigator.serviceWorker.register('/sw.js').catch(()=>{});
@@ -14,7 +14,7 @@
   let account = read('dw-account', null);
   let settings=read('dw-settings',[true,true,true,false]);
   settings[3]=read('dw-theme','light')==='dark';
-  const applyTheme=(dark,persist=true)=>{document.body.classList.toggle('dark-mode',dark);document.documentElement.style.colorScheme=dark?'dark':'light';settings[3]=dark;if(persist){write('dw-theme',dark?'dark':'light');write('dw-settings',settings);}$$('[data-theme-toggle]').forEach(toggle=>{if(toggle instanceof HTMLInputElement)toggle.checked=dark;toggle.setAttribute('aria-pressed',String(dark));if(toggle instanceof HTMLButtonElement)toggle.textContent=dark?'☀ Light':'☾ Dark';});const settingToggle=$$('.setting-row input')[3];if(settingToggle)settingToggle.checked=dark;};
+  const applyTheme=(dark,persist=true)=>{document.body.classList.toggle('dark-mode',dark);const chromeTheme=document.querySelector('meta[name=theme-color]');if(chromeTheme)chromeTheme.content=dark?'#142c3b':'#2d7198';document.documentElement.style.colorScheme=dark?'dark':'light';settings[3]=dark;if(persist){write('dw-theme',dark?'dark':'light');write('dw-settings',settings);}$$('[data-theme-toggle]').forEach(toggle=>{if(toggle instanceof HTMLInputElement)toggle.checked=dark;toggle.setAttribute('aria-pressed',String(dark));if(toggle instanceof HTMLButtonElement)toggle.textContent=dark?'☀ Light':'☾ Dark';});const settingToggle=$$('.setting-row input')[3];if(settingToggle)settingToggle.checked=dark;};
   applyTheme(settings[3],false);
   let themeButton=$('[data-theme-toggle]');if(!themeButton){themeButton=document.createElement('button');themeButton.type='button';themeButton.className='theme-toggle';themeButton.dataset.themeToggle='';themeButton.setAttribute('aria-label','Toggle dark theme');$('.site-header,.auth-header')?.append(themeButton);}themeButton.textContent=read('dw-theme','light')==='dark'?'☀ Light':'☾ Dark';themeButton.setAttribute('aria-pressed',String(read('dw-theme','light')==='dark'));
   themeButton.addEventListener('click',()=>{const dark=document.body.classList.contains('dark-mode');applyTheme(!dark);themeButton.textContent=dark?'☾ Dark':'☀ Light';});
@@ -136,4 +136,3 @@
   }
   $('[data-export-personal]')?.addEventListener('click',()=>{const data={exportedAt:new Date().toISOString(),account:account?{name:account.name,email:account.email}:null,files:files.map(({name,type,date,size,favorite,trashed})=>({name,type,date,size,favorite:Boolean(favorite),trashed:Boolean(trashed)})),orders:read('dw-orders',[]).filter(order=>order.email===account?.email)};const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'})),link=document.createElement('a');link.href=url;link.download='dodzworx-browser-data.json';link.click();URL.revokeObjectURL(url);toast('Your browser data export is ready.');});
 })();
-

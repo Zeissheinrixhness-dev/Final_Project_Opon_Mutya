@@ -56,3 +56,37 @@ body.dark-mode .auth-header .brand-mark{color:#a8ddf5}
 body.dark-mode .auth-header .brand small{color:#c6d6de}
 @media(max-width:700px){body.dark-mode .site-header .nav{background:#152631;border-top:1px solid #354d59;box-shadow:0 12px 24px #06101888}body.dark-mode .site-header .nav a,body.dark-mode .site-header .nav button{color:#d7e8ef}body.dark-mode .site-header .nav a.active{color:#83c9eb}}
 
+/* 2026 visual polish: one calm blue hue, softer rhythm, legible controls */
+:root{--sky:#eaf4fa;--blue:#2d7198;--ink:#17384d;--muted:#607f92;--line:#d6e5ee;--shadow:0 18px 44px rgba(39,105,145,.16)}
+html,body{min-height:100vh;min-height:100svh}
+.hero-blue{background:linear-gradient(118deg,#214d69 0%,#326f91 42%,#4588aa 74%,#5a9cbb 100%)}
+.hero-status{background:linear-gradient(145deg,#347da2 0%,#28658a 55%,#214d72 100%);box-shadow:0 20px 48px rgba(14,51,76,.24)}
+.hero-status>p{position:relative;quotes:"“" "”";padding-inline:14px}.hero-status>p:before{content:open-quote;position:absolute;right:100%;top:-.23em;font:700 3.5em/1 Georgia,serif;color:#c9edff}.hero-status>p:after{content:close-quote;position:absolute;left:100%;bottom:-.52em;font:700 3.5em/1 Georgia,serif;color:#c9edff}
+.hero-buttons{display:flex;align-items:center;gap:12px;flex-wrap:nowrap}.hero-buttons .button,.button,.cart-open{white-space:nowrap}.hero-main .button{font-size:13px}.button-blue,.button-dark{box-shadow:0 8px 20px rgba(35,105,148,.2)}
+.plan-card,.service-card,.update-card,.panel,.contact-panel{border-color:rgba(57,119,153,.16);box-shadow:0 12px 34px rgba(43,103,137,.09)}
+.plan-card.featured{border:2px solid #438bb1;box-shadow:0 18px 44px rgba(39,118,164,.22),0 0 0 5px rgba(73,151,190,.11);transform:translateY(-5px)}.plan-badge{background:linear-gradient(100deg,#2d7198,#4d9bc1);color:#fff}
+:where(.section-kicker,.eyebrow,.topline,.brand small,.service-card>a,.plan-desc,.plan-card li,.footer-bottom,.stat-caption,.data-table th,.data-table td,.admin-sidebar>a,.smart-advisor p:not(.eyebrow)){font-size:max(11px,1em);font-weight:500}
+.topline,.brand small,.section-kicker,.eyebrow,.footer-bottom,.data-table th{letter-spacing:.035em}
+:where(.site-header,.section-title-row,.panel-heading,.table-pagination){border-color:rgba(52,111,143,.14)}
+.data-table td,.data-table th{border-bottom-color:rgba(56,111,142,.13)}
+:where(.button,.nav a,.nav button,.theme-toggle){font-weight:600}
+:where(button,a,input,select,textarea):focus-visible{outline:3px solid #ffbf47;outline-offset:3px;box-shadow:0 0 0 5px rgba(255,191,71,.2)}
+body.dark-mode{--sky:#142c3b;--white:#1b3545;--ink:#edf6fa;--muted:#b1cbd8;--line:#33576a;--shadow:0 18px 44px rgba(1,12,20,.34)}
+body.dark-mode .plan-card.featured{border-color:#67b3d7;box-shadow:0 18px 44px rgba(12,86,126,.35),0 0 0 5px rgba(103,179,215,.13)}
+body.dark-mode :where(.panel,.service-card,.update-card,.plan-card,.contact-panel){box-shadow:0 12px 34px rgba(0,13,22,.22)}
+body.dark-mode .hero-blue{background:linear-gradient(118deg,#173a52 0%,#1d4e6a 42%,#276484 74%,#34799a 100%)}
+body.dark-mode .hero-status{background:linear-gradient(145deg,#245e7b,#1d4c69 55%,#193d59)}
+@media(max-width:540px){.hero-buttons{gap:8px}.hero-buttons .button{font-size:12px;padding:11px 13px}.plan-card.featured{transform:none}}
+
+/* Consistent hue and readable utility text across the whole interface */
+.hero-main h1 em,.inner-hero h1 em,.updates-copy h2 em,.cta-band h2 em,.auth-heading h1 em{color:#c7eaff}
+.plan-card.gold,.plan-card.gold .plan-name,.plan-card.gold .plan-capacity,.plan-card.gold .plan-price strong{color:inherit}.plan-card.gold{border-color:rgba(57,119,153,.16);background:var(--white)}
+.topline{font-size:11px;letter-spacing:.07em}.brand small{font-size:11px}.eyebrow,.section-kicker{font-size:11px;letter-spacing:.1em}.nav a,.nav button{font-size:13px}.button,.theme-toggle,.cart-open{font-size:13px}.progress-caption,.plan-desc,.plan-card li,.footer-bottom,.stat-caption,.data-table th,.data-table td,.admin-sidebar>a,.smart-advisor p:not(.eyebrow),.demo-admin-box p,.demo-admin-box small,.admin-demo-banner{font-size:11px}.hero-status-note{font-size:12px}.button{min-height:42px}
+body.dark-mode .hero-main h1 em,body.dark-mode .inner-hero h1 em,body.dark-mode .updates-copy h2 em,body.dark-mode .cta-band h2 em,body.dark-mode .auth-heading h1 em{color:#b7e4ff}
+body.dark-mode .plan-card.gold{background:#1e3340;border-color:#3a5563;color:#e7f0f4}
+@media(max-width:700px){.topline{font-size:10px}.admin-sidebar>a{font-size:11px}.brand small{font-size:10px}}
+
+.contact-panel h2 em{color:#c7eaff}
+.cta-band{background:linear-gradient(120deg,#214d69 0%,#326f91 48%,#4588aa 78%,#5a9cbb 100%)}
+.update-card-top,.update-card>small,.plan-badge,.update-card p{font-size:11px;letter-spacing:.035em}
+body.dark-mode .contact-panel h2 em{color:#c7eaff}
